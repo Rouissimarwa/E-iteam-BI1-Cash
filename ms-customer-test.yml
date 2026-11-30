@@ -1,0 +1,10 @@
+build:
+  version: "4.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers git-l test APIs"
+  contactDetails:
+    name: "Marwa Rouissi - Tester Ingineer"
+    mail: "marwa.rouissi@iteam-univ.tn"
+  onCallSupport:
+    - (216) 97 666 453
+    - (216) 95 645 222

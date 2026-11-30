@@ -1,0 +1,10 @@
+build:
+  version: "2.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers git-l prod APIs"
+  contactDetails:
+    name: "haykel kalai - product Owner"
+    mail: "haykel.kalai@iteam-univ.tn"
+  onCallSupport:
+    - (216) 97 555 234
+    - (216) 95 756 857

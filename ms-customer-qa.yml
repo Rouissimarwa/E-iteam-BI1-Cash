@@ -1,0 +1,10 @@
+build:
+  version: "3.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers hostttt APIs"
+  contactDetails:
+    name: "Safa Rouissi - QA Ingineer"
+    mail: "safa.rouissi@iteam-univ.tn"
+  onCallSupport:
+    - (216) 97 324 756
+    - (216) 95 423 857
