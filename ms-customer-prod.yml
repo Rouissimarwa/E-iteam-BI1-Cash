@@ -1,7 +1,7 @@
 build:
   version: "2.0"
 customers:
-  message: "Welcome to iTeam cash bank-customers git-l prod APIs"
+  message: "Welcome to iTeam cash bank-customers git prod APIs"
   contactDetails:
     name: "haykel kalai - product Owner"
     mail: "haykel.kalai@iteam-univ.tn"
